@@ -8,46 +8,67 @@ import {
   FaFacebookF,
 } from "react-icons/fa6";
 import euroImage1 from "../assets/images/euro-image1.jpg";
-import euroImage3 from "../assets/images/euroimage3.jpg";
 import empowermentPic from "../assets/images/empoerment.jpg";
 import myImage from "../assets/images/my-image.jpeg";
+import bunmiPic from "../assets/images/bunmi-pic.jpeg";
+import victorPic from "../assets/images/victorpic.jpeg";
 
 const leadershipTeam = [
   {
-    name: "Alexander Olaoye",
-    role: "Founder & Executive Director",
+    name: "ALEXANDER OLUWAYANMIFE OLAOYE",
+    role: "IT TEAM LEAD",
     image: myImage,
     description:
-      "Provides strategic leadership and drives the initiative's vision, partnerships and community development programmes.",
+      "He's a full-stack software engineer, health practitioner, and technology enthusiast with a strong interest in artificial intelligence, data analytics, and digital innovation. He is passionate about leveraging technology to solve real-world problems, empower young people, and create meaningful social impact. He is also the founder of NextBuilder Empowerment Initiative, an initiative committed to youth development, technology empowerment, and community transformation.",
     socials: ["linkedin", "twitter", "instagram"],
   },
   {
-    name: "Alexander Olaoye",
-    role: "Programme Director",
+    name: "ADEBOLA OGUNDARE",
+    role: "MEDIA COORDINATOR ",
     image: myImage,
     description:
       "Oversees programmes and ensures that projects are effectively implemented and aligned with our mission.",
     socials: ["linkedin", "instagram"],
   },
   {
-    name: "bunmi Olaoye",
-    role: "Operations Director",
-    image: myImage,
+    name: "OLUBUNMI AWOPETU",
+    role: "MEDIA COORDINATOR ",
+    image: bunmiPic,
     description:
-      "Coordinates organisational operations and helps ensure effective delivery of our programmes and activities.",
+      "A nursing student and Director of Health, NANS Ekiti State, passionate about healthcare, content creation, and personal growth. I aspire to make a lasting impact while inspiring and empowering others.",
+    socials: ["linkedin", "instagram"],
+  },
+
+  {
+    name: "OLUWAYANMIFE Olaoye",
+    role: "GEN SEC, CONTENT WRITER",
+    image: euroImage1,
+    description:
+      "Builds relationships with communities, volunteers and local partners.",
+    socials: ["linkedin", "instagram"],
+  },
+
+  {
+    name: "ISRAEL AYOMIDE OGUMOLA",
+    role: "GRAPHIC DESIGNER",
+    image: euroImage1,
+    description:
+      "Builds relationships with communities, volunteers and local partners.",
+    socials: ["linkedin", "instagram"],
+  },
+
+  {
+    name: "DUYILEMII VICTOR FAMISA",
+    role: "IT TEAM",
+    image: victorPic,
+    description:
+      "Coordinates projects and works closely with communities and stakeholders.",
     socials: ["linkedin", "instagram"],
   },
 ];
 
 const programmeTeam = [
-  {
-    name: "Alexander adebola",
-    role: "Project Coordinator",
-    image: euroImage3,
-    description:
-      "Coordinates projects and works closely with communities and stakeholders.",
-    socials: ["linkedin", "instagram"],
-  },
+  
   {
     name: "Ogundare Bunmi",
     role: "Communications Lead",
@@ -64,6 +85,8 @@ const programmeTeam = [
       "Builds relationships with communities, volunteers and local partners.",
     socials: ["linkedin", "instagram"],
   },
+
+  
 ];
 
 const SocialIcon = ({ type }) => {
